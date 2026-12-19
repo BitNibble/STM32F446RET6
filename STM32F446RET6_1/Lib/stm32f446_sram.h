@@ -1,0 +1,26 @@
+/******************************************************************************
+	STM32 XXX SRAM
+Author:   <sergio.salazar.santos@gmail.com>
+License:  GNU General Public License
+Hardware: STM32-XXX
+Date:     19062023
+Comment:
+	
+*******************************************************************************/
+#ifndef _STM32FXXXSRAM_H_
+	#define _STM32FXXXSRAM_H_
+
+/*** Library ***/
+#include "stm32f446ret6.h"
+/*** SRAM TypeDef ***/
+typedef const struct
+{
+	void (*access)(void);
+
+}STM32FXXX_SRAM_Handler;
+
+STM32FXXX_SRAM_Handler* sram(void);
+
+#endif
+/*** EOF ***/
+
